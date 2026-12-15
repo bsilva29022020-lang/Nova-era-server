@@ -1,0 +1,5 @@
+{
+"name": "nova-era-server",
+"version": "1.0.0",
+"scripts": { "start": "node nova_era_id_server.js" }
+}
